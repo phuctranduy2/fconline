@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T20:11:33Z",
+  "basePath": "audio",
+  "categories": {
+    "intro": [
+      "intro/intro_1.mp3",
+      "intro/intro_2.mp3",
+      "intro/intro_3.mp3",
+      "intro/intro_4.mp3",
+      "intro/intro_5.mp3",
+      "intro/intro_6.mp3",
+      "intro/intro_7.mp3",
+      "intro/intro_8.mp3"
+    ],
+    "goal": [
+      "blv1/goal_1.mp3",
+      "blv1/goal_2.mp3",
+      "blv1/goal_3.mp3",
+      "blv1/goal_4.mp3",
+      "blv1/goal_5.mp3",
+      "blv1/goal_6.mp3",
+      "blv1/goal_7.mp3",
+      "blv1/goal_8.mp3",
+      "blv1/goal_9.mp3",
+      "blv1/goal_10.mp3"
+    ],
+    "shoot": [
+      "blv1/shoot_1.mp3",
+      "blv1/shoot_2.mp3",
+      "blv1/shoot_3.mp3",
+      "blv1/shoot_4.mp3",
+      "blv1/shoot_5.mp3",
+      "blv1/shoot_6.mp3"
+    ],
+    "pass": [
+      "blv1/pass_1.mp3",
+      "blv1/pass_2.mp3",
+      "blv1/pass_3.mp3",
+      "blv1/pass_4.mp3",
+      "blv1/pass_5.mp3",
+      "blv1/pass_6.mp3",
+      "blv1/pass_7.mp3",
+      "blv1/pass_8.mp3",
+      "blv1/pass_9.mp3",
+      "blv1/pass_10.mp3",
+      "blv1/pass_11.mp3",
+      "blv1/pass_12.mp3"
+    ],
+    "miss": [
+      "blv1/miss_1.mp3",
+      "blv1/miss_2.mp3",
+      "blv1/miss_3.mp3",
+      "blv1/miss_4.mp3",
+      "blv1/miss_5.mp3",
+      "blv1/miss_6.mp3",
+      "blv1/miss_7.mp3",
+      "blv1/miss_8.mp3",
+      "blv1/miss_9.mp3",
+      "blv1/miss_10.mp3",
+      "blv1/miss_11.mp3",
+      "blv1/miss_12.mp3",
+      "blv1/miss_13.mp3",
+      "blv1/miss_14.mp3",
+      "blv1/miss_15.mp3",
+      "blv1/miss_16.mp3"
+    ],
+    "save": [
+      "blv1/save_1.mp3",
+      "blv1/save_2.mp3",
+      "blv1/save_3.mp3",
+      "blv1/save_4.mp3",
+      "blv1/save_5.mp3",
+      "blv1/save_6.mp3"
+    ],
+    "tackle": [
+      "blv1/tackle_1.mp3",
+      "blv1/tackle_2.mp3",
+      "blv1/tackle_3.mp3",
+      "blv1/tackle_4.mp3"
+    ],
+    "after_goal": [],
+    "after_miss": [
+      "blv2/after_miss_1.mp3"
+    ],
+    "midfield": [
+      "blv2/midfield_1.mp3",
+      "blv2/midfield_2.mp3",
+      "blv2/midfield_3.mp3",
+      "blv2/midfield_4.mp3",
+      "blv2/midfield_5.mp3",
+      "blv2/midfield_6.mp3",
+      "blv2/midfield_7.mp3",
+      "blv2/midfield_8.mp3"
+    ]
+  },
+  "players": {
+    "kylian_mbappe": {
+      "calm": "players/kylian_mbappe_calm.mp3",
+      "excited": "players/kylian_mbappe_excited.mp3",
+      "scream": "players/kylian_mbappe_scream.mp3"
+    },
+    "vinicius_junior": {
+      "calm": "players/vinicius_junior_calm.mp3",
+      "excited": "players/vinicius_junior_excited.mp3",
+      "scream": "players/vinicius_junior_scream.mp3"
+    },
+    "erling_haaland": {
+      "calm": "players/erling_haaland_calm.mp3",
+      "excited": "players/erling_haaland_excited.mp3",
+      "scream": "players/erling_haaland_scream.mp3"
+    },
+    "mohamed_salah": {
+      "calm": "players/mohamed_salah_calm.mp3",
+      "excited": "players/mohamed_salah_excited.mp3",
+      "scream": "players/mohamed_salah_scream.mp3"
+    },
+    "raphinha": {
+      "calm": "players/raphinha_calm.mp3",
+      "excited": "players/raphinha_excited.mp3",
+      "scream": "players/raphinha_scream.mp3"
+    },
+    "pedri": {
+      "calm": "players/pedri_calm.mp3",
+      "excited": "players/pedri_excited.mp3",
+      "scream": "players/pedri_scream.mp3"
+    },
+    "bukayo_saka": {
+      "calm": "players/bukayo_saka_calm.mp3",
+      "excited": "players/bukayo_saka_excited.mp3",
+      "scream": "players/bukayo_saka_scream.mp3"
+    },
+    "william_saliba": {
+      "calm": "players/william_saliba_calm.mp3",
+      "excited": "players/william_saliba_excited.mp3",
+      "scream": "players/william_saliba_scream.mp3"
+    },
+    "virgil_van_dijk": {
+      "calm": "players/virgil_van_dijk_calm.mp3",
+      "excited": "players/virgil_van_dijk_excited.mp3",
+      "scream": "players/virgil_van_dijk_scream.mp3"
+    },
+    "harry_kane": {
+      "calm": "players/harry_kane_calm.mp3",
+      "excited": "players/harry_kane_excited.mp3",
+      "scream": "players/harry_kane_scream.mp3"
+    },
+    "jamal_musiala": {
+      "calm": "players/jamal_musiala_calm.mp3",
+      "excited": "players/jamal_musiala_excited.mp3",
+      "scream": "players/jamal_musiala_scream.mp3"
+    },
+    "lautaro_martinez": {
+      "calm": "players/lautaro_martinez_calm.mp3",
+      "excited": "players/lautaro_martinez_excited.mp3",
+      "scream": "players/lautaro_martinez_scream.mp3"
+    },
+    "federico_valverde": {
+      "calm": "players/federico_valverde_calm.mp3",
+      "excited": "players/federico_valverde_excited.mp3",
+      "scream": "players/federico_valverde_scream.mp3"
+    },
+    "bruno_fernandes": {
+      "calm": "players/bruno_fernandes_calm.mp3",
+      "excited": "players/bruno_fernandes_excited.mp3",
+      "scream": "players/bruno_fernandes_scream.mp3"
+    },
+    "marcus_rashford": {
+      "calm": "players/marcus_rashford_calm.mp3",
+      "excited": "players/marcus_rashford_excited.mp3",
+      "scream": "players/marcus_rashford_scream.mp3"
+    },
+    "lisandro_martinez": {
+      "calm": "players/lisandro_martinez_calm.mp3",
+      "excited": "players/lisandro_martinez_excited.mp3",
+      "scream": "players/lisandro_martinez_scream.mp3"
+    },
+    "diogo_dalot": {
+      "calm": "players/diogo_dalot_calm.mp3",
+      "excited": "players/diogo_dalot_excited.mp3",
+      "scream": "players/diogo_dalot_scream.mp3"
+    },
+    "theo_hernandez": {
+      "calm": "players/theo_hernandez_calm.mp3",
+      "excited": "players/theo_hernandez_excited.mp3",
+      "scream": "players/theo_hernandez_scream.mp3"
+    },
+    "rafael_leao": {
+      "calm": "players/rafael_leao_calm.mp3",
+      "excited": "players/rafael_leao_excited.mp3",
+      "scream": "players/rafael_leao_scream.mp3"
+    },
+    "achraf_hakimi": {
+      "calm": "players/achraf_hakimi_calm.mp3",
+      "excited": "players/achraf_hakimi_excited.mp3",
+      "scream": "players/achraf_hakimi_scream.mp3"
+    },
+    "ousmane_dembele": {
+      "calm": "players/ousmane_dembele_calm.mp3",
+      "excited": "players/ousmane_dembele_excited.mp3",
+      "scream": "players/ousmane_dembele_scream.mp3"
+    },
+    "antonio_rudiger": {
+      "calm": "players/antonio_rudiger_calm.mp3",
+      "excited": "players/antonio_rudiger_excited.mp3",
+      "scream": "players/antonio_rudiger_scream.mp3"
+    },
+    "ruben_dias": {
+      "calm": "players/ruben_dias_calm.mp3",
+      "excited": "players/ruben_dias_excited.mp3",
+      "scream": "players/ruben_dias_scream.mp3"
+    },
+    "josko_gvardiol": {
+      "calm": "players/josko_gvardiol_calm.mp3",
+      "excited": "players/josko_gvardiol_excited.mp3",
+      "scream": "players/josko_gvardiol_scream.mp3"
+    },
+    "alessandro_bastoni": {
+      "calm": "players/alessandro_bastoni_calm.mp3",
+      "excited": "players/alessandro_bastoni_excited.mp3",
+      "scream": "players/alessandro_bastoni_scream.mp3"
+    },
+    "nicolo_barella": {
+      "calm": "players/nicolo_barella_calm.mp3",
+      "excited": "players/nicolo_barella_excited.mp3",
+      "scream": "players/nicolo_barella_scream.mp3"
+    },
+    "declan_rice": {
+      "calm": "players/declan_rice_calm.mp3",
+      "excited": "players/declan_rice_excited.mp3",
+      "scream": "players/declan_rice_scream.mp3"
+    },
+    "abdou_diallo": {
+      "calm": "players/abdou_diallo_calm.mp3",
+      "excited": "players/abdou_diallo_excited.mp3"
+    },
+    "abdoul_tapsoba": {
+      "calm": "players/abdoul_tapsoba_calm.mp3"
+    },
+    "abdoulaye_ba": {
+      "calm": "players/abdoulaye_ba_calm.mp3"
+    },
+    "abdoullah_ba": {
+      "calm": "players/abdoullah_ba_calm.mp3"
+    },
+    "adam_johnson": {
+      "calm": "players/adam_johnson_calm.mp3",
+      "excited": "players/adam_johnson_excited.mp3",
+      "scream": "players/adam_johnson_scream.mp3"
+    },
+    "adam_morgan": {
+      "calm": "players/adam_morgan_calm.mp3"
+    },
+    "adam_robinson": {
+      "calm": "players/adam_robinson_calm.mp3"
+    },
+    "adama_fofana": {
+      "calm": "players/adama_fofana_calm.mp3"
+    },
+    "adama_fofana_ci": {
+      "calm": "players/adama_fofana_ci_calm.mp3"
+    },
+    "adama_traore": {
+      "calm": "players/adama_traore_calm.mp3",
+      "scream": "players/adama_traore_scream.mp3"
+    },
+    "adama_traore_diarra": {
+      "calm": "players/adama_traore_diarra_calm.mp3",
+      "excited": "players/adama_traore_diarra_excited.mp3",
+      "scream": "players/adama_traore_diarra_scream.mp3"
+    },
+    "adria_guerrero": {
+      "calm": "players/adria_guerrero_calm.mp3"
+    },
+    "adrian_ramos": {
+      "calm": "players/adrian_ramos_calm.mp3",
+      "excited": "players/adrian_ramos_excited.mp3",
+      "scream": "players/adrian_ramos_scream.mp3"
+    },
+    "adriano_correia": {
+      "calm": "players/adriano_correia_calm.mp3",
+      "excited": "players/adriano_correia_excited.mp3"
+    },
+    "adrien_silva": {
+      "scream": "players/adrien_silva_scream.mp3"
+    },
+    "ait_nouri": {
+      "calm": "players/ait_nouri_calm.mp3",
+      "excited": "players/ait_nouri_excited.mp3"
+    },
+    "albie_morgan": {
+      "calm": "players/albie_morgan_calm.mp3"
+    },
+    "aleix_vidal": {
+      "calm": "players/aleix_vidal_calm.mp3",
+      "excited": "players/aleix_vidal_excited.mp3"
+    },
+    "alejandro_dario_gomez": {
+      "calm": "players/alejandro_dario_gomez_calm.mp3",
+      "excited": "players/alejandro_dario_gomez_excited.mp3",
+      "scream": "players/alejandro_dario_gomez_scream.mp3"
+    },
+    "alessandro_del_piero": {
+      "calm": "players/alessandro_del_piero_calm.mp3",
+      "excited": "players/alessandro_del_piero_excited.mp3"
+    }
+  },
+  "transcripts": {
+    "intro/intro_1.mp3": "Yem mốt của cha đấu đã chính thức được bắt đầu",
+    "intro/intro_2.mp3": "Hiệp một của trở rau đã chính thức được bắt đầu.",
+    "intro/intro_3.mp3": "Như vậy là hiệp mốt của trại đấu đã chính thức được bắt đầu.",
+    "intro/intro_4.mp3": "Như vậy là hiệm môn của trại đấu đã chính thức được bắt đầu",
+    "intro/intro_5.mp3": "Chào mừng các bạn!",
+    "intro/intro_6.mp3": "Như vậy thì mọi công tác chuẩn bị cho trại đấu này cũng đã xong rùi Hiệp 1 của trại đấu cũng đã chính tức được bắt đầu",
+    "intro/intro_7.mp3": "Vì vậy là tiếng Còi của trộm tài đã vàng lần.",
+    "intro/intro_8.mp3": "cũng đã bắt đầu có những sự nhiều nhiệm hơn trong cách đá của cả hai đội họ bắt đầu chuyển khai một đội hình dân cao hơn",
+    "blv1/goal_1.mp3": "Yooo... Đây là bàn thắng trong lòng nhớ mộ",
+    "blv1/goal_2.mp3": "Đình cao, đình cao lại đây",
+    "blv1/goal_3.mp3": "Đây vỡ là siêu phẩm này Đình cao, đình cao là đây",
+    "blv1/goal_4.mp3": "Nó có bàn đằng mà đó là một ba sử lý rất đằng cấp",
+    "blv1/goal_5.mp3": "Đã thi đấu sức bùng nổ với quốc trích trồng chân đông ăn này",
+    "blv1/goal_6.mp3": "Đợi rồi, bàn thắng đi nào!",
+    "blv1/goal_7.mp3": "Đúng là một con quái vật không thể tin nổi. Đó là một bàn thắng tuyệt vời.",
+    "blv1/goal_8.mp3": "Giấm 3 cái bàn dế không ghi, lại ghi những cái bàn mà người ta cũng không nghĩ là có thể tạo thành bàn tắm",
+    "blv1/goal_9.mp3": "Bạn này có lẽ là phải theo dõi đi theo dõi lại Nó quá đẳng cấp",
+    "blv1/goal_10.mp3": "Cái gì đến đây? Quá đẳng cấp! Ui, ôi!",
+    "blv1/shoot_1.mp3": "Qua này mà vào thì phải nói là hết sức là phong thủy đua này",
+    "blv1/shoot_2.mp3": "quá sơ dài cho cu đá của mình",
+    "blv1/shoot_3.mp3": "Một cô đánh đầu quá khó!",
+    "blv1/shoot_4.mp3": "Lựa có này có vào không anh em?",
+    "blv1/shoot_5.mp3": "Giờ có này có vào không anh em?",
+    "blv1/shoot_6.mp3": "Không thể tùng ra khu rất điểm!",
+    "blv1/pass_1.mp3": "và đường chuyển rất chính xác dành cho đôi bạn.",
+    "blv1/pass_2.mp3": "Một phá cháu bão sắt tinh tây",
+    "blv1/pass_3.mp3": "Và sau đó là một đường chuyển ra đây",
+    "blv1/pass_4.mp3": "Phải chào cây rất hay!",
+    "blv1/pass_5.mp3": "Và chào khai rất hay!",
+    "blv1/pass_6.mp3": "Đừng chuyên hãy!",
+    "blv1/pass_7.mp3": "Đừng chuyên hãy này!",
+    "blv1/pass_8.mp3": "Đừng chuyên hay này!",
+    "blv1/pass_9.mp3": "Và phối hợp đẹp và cũng đã phải nói là cũng không thể che vào đâu được.",
+    "blv1/pass_10.mp3": "Phối hợp rất bài bản.",
+    "blv1/pass_11.mp3": "Tài phối hợp dật hảy?",
+    "blv1/pass_12.mp3": "Đưa bóng vào!",
+    "blv1/miss_1.mp3": "Rất đáng tiếc lời thành quốc bờ rồi, những anh đã giết điểm đi ra ngoài",
+    "blv1/miss_2.mp3": "Tưởng chừng như đó là một bàn đắng nhưng điều này vẫn chưa xảy ra",
+    "blv1/miss_3.mp3": "Ui dồi, ui, sao lại xúc có bóng ra thế này?",
+    "blv1/miss_4.mp3": "Nhưng anh đã giữ điểm đi ra ngoài",
+    "blv1/miss_5.mp3": "Bóng đã đi ra ngoài đường biển",
+    "blv1/miss_6.mp3": "Cán chỉnh ngắm nghĩa rất kỹ rồi, nhưng mà hỗng lại đi ra ngoài",
+    "blv1/miss_7.mp3": "Rồi ôi anh ơi! Sao này bỏ lỡ cơ hồi? Ngon ăn thế như vầy!",
+    "blv1/miss_8.mp3": "Không thể không tiếc ở một câu ấy như thế này. Những cuối cùng anh lại rất điểm đưa bóng đi ra ngoài.",
+    "blv1/miss_9.mp3": "Một pha giữ điểm quá thiếu chuẩn sắc",
+    "blv1/miss_10.mp3": "Nhưng đó là một cơ hội rất rất rất đáng thiết",
+    "blv1/miss_11.mp3": "Rất đáng tiếc là tình úc bờ rồi",
+    "blv1/miss_12.mp3": "Rất đáng tiếc ở phòng bóng bờ rồi",
+    "blv1/miss_13.mp3": "Quá phùng vũi cho cơ hội vừa rồi",
+    "blv1/miss_14.mp3": "Quá phùng vũi cho cậu ấy vừa rồi",
+    "blv1/miss_15.mp3": "rất đáng tiếc ở tình khuống vừa rồi.",
+    "blv1/miss_16.mp3": "Và chạm bóng rất thiếu cảm giác",
+    "blv1/save_1.mp3": "Đó là tình huân cứu thừa tuyệt vời!",
+    "blv1/save_2.mp3": "Đó là tình huân cứu thuộc tuyệt vời!",
+    "blv1/save_3.mp3": "Cũng đã tốt nhưng người bắt cũng cực hầy",
+    "blv1/save_4.mp3": "Cũ đã tốt nhưng người bắt cũng cơ khảy",
+    "blv1/save_5.mp3": "Khó như thế này mà anh ta vẫn bắt được",
+    "blv1/save_6.mp3": "Có như thế này mà anh ta vẫn bắt được",
+    "blv1/tackle_1.mp3": "Đó là một tình huống cách bóng chính xác",
+    "blv1/tackle_2.mp3": "Và cướp bão hay",
+    "blv1/tackle_3.mp3": "Mặt bóng rồi!",
+    "blv1/tackle_4.mp3": "Mất bóng rồi",
+    "blv2/midfield_1.mp3": "Từ đầu trận thì giữa sân đang là điểm nóng thực sự rất nhiều pha chém sau chém trước từ câu thuộc cái bên.",
+    "blv2/midfield_2.mp3": "Chẳng đấu đàng diễn ra vô cùng tốc độ.",
+    "blv2/midfield_3.mp3": "Một tinh thần đi đấu tuyệt vời của cả hai bên mang đến cho chúng ta một thế chân cười mở.",
+    "blv2/midfield_4.mp3": "Đây là một chặn đấu căng thẳng và không có chỗ dành cho những sai lầm.",
+    "blv2/midfield_5.mp3": "khống khí của trợ đấu này đang diễn ra thức sự căng thẳng.",
+    "blv2/midfield_6.mp3": "Đấy rồi, tốc độ, tốc độ em ơi!",
+    "blv2/midfield_7.mp3": "Với mà tốc độ cơ kỳ tróng mặt",
+    "blv2/midfield_8.mp3": "Mọi thứ đã nằm trong tâm kiểm soát",
+    "blv2/after_miss_1.mp3": "Rất đáng tiếc là tình úc vừa rồi Một chút tình tế nữa thôi thì có thể đã ghi bàn"
+  }
+}

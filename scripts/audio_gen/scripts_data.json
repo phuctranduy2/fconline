@@ -1,0 +1,108 @@
+{
+  "config": {
+    "model": "gemini-2.5-flash-preview-tts",
+    "blv1_voice": "Puck",
+    "blv2_voice": "Charon",
+    "mp3_bitrate": "64k"
+  },
+  "intro": {
+    "intro_1.mp3": {
+      "speaker": "blv1",
+      "text": "Chào mừng quý vị và các bạn đang đến với sân vận động rực lửa ánh đèn cho trận cầu tâm điểm ngày hôm nay!"
+    },
+    "intro_2.mp3": {
+      "speaker": "blv2",
+      "text": "Bầu không khí trên các khán đài lúc này đang nóng hơn bao giờ hết, cả hai đội đều tung ra đội hình mạnh nhất."
+    },
+    "intro_3.mp3": {
+      "speaker": "blv1",
+      "text": "Hai mươi hai ngôi sao đã sẵn sàng bước vào cuộc đối đầu đỉnh cao đầy tốc độ và kỹ thuật!"
+    },
+    "intro_4.mp3": {
+      "speaker": "blv1",
+      "text": "Tiếng còi khai cuộc sắp vang lên! Hiệp một trận đấu chính thức bắt đầu!"
+    }
+  },
+  "blv1": {
+    "pass_1.mp3": "Đường mở bóng rất thoáng hướng tới",
+    "pass_2.mp3": "Pha chọc khe quá tinh tế dành cho",
+    "pass_3.mp3": "Chuyển cánh cực nhanh tới vị trí của",
+    "pass_4.mp3": "Nhịp phối hợp gọn gàng đưa bóng cho",
+    "pass_5.mp3": "Đường chuyền vượt tuyến tìm đến chân",
+    "shoot_1.mp3": "Tung cú dứt điểm ngay! Quá quyết đoán!",
+    "shoot_2.mp3": "Ra chân cực nhanh!",
+    "shoot_3.mp3": "Cú sút đầy uy lực hướng thẳng về khung thành!",
+    "shoot_4.mp3": "Bắt vô lê rất táo bạo!",
+    "goal_1.mp3": "Vào rồi! Không thể tin nổi, một siêu phẩm quá đẳng cấp!",
+    "goal_2.mp3": "Vào rồi! Lưới đã rung lên, một cú sút không thể cản phá!",
+    "goal_3.mp3": "Tuyệt vời! Bàn thắng quá xứng đáng cho pha xử lý vừa rồi!",
+    "goal_4.mp3": "Vào rồi! Quá lạnh lùng và chính xác trong vòng cấm!",
+    "goal_5.mp3": "Một khoảnh khắc bùng nổ! Thủ môn chỉ biết đứng nhìn!",
+    "brace.mp3": "Vào rồi! Cú đúp hoàn hảo! Anh ấy đang chơi như lên đồng!",
+    "hattrick.mp3": "Không thể tin nổi! Một cú hát tríc quá đẳng cấp, khán đài như nổ tung!",
+    "late_winner.mp3": "Bàn thắng vàng ở những phút cuối cùng! Một kịch bản không tưởng!",
+    "equalizer.mp3": "Vào rồi! Bàn gỡ hòa quý giá đưa trận đấu trở lại vạch xuất phát!",
+    "save_1.mp3": "Đã bay người cứu thua xuất thần! Phản xạ quá tuyệt vời!",
+    "save_2.mp3": "Cứu thua ngoạn mục ngay trước vạch vôi!",
+    "save_3.mp3": "Một pha cản phá đẳng cấp thế giới, từ chối bàn thắng mười mươi!",
+    "tackle_1.mp3": "Cắt bóng quá hay, lấy lại quyền kiểm soát ngay lập tức!",
+    "tackle_2.mp3": "Pha đoạt bóng đầy quyết đoán và chính xác!",
+    "pa_goal_for.mp3": "Bàn thắng cho đội chủ nhà! Người lập công mang tên"
+  },
+  "blv2": {
+    "after_goal_1.mp3": "Một khoảnh khắc xuất thần, hàng phòng ngự gần như bị đánh bại hoàn toàn trong tình huống vừa rồi.",
+    "after_goal_2.mp3": "Chỉ một thoáng mất tập trung nơi hàng thủ và cái giá phải trả ngay lập tức.",
+    "after_goal_3.mp3": "Khả năng chọn vị trí và dứt điểm gọn gàng đã tạo nên sự khác biệt lớn.",
+    "after_miss_1.mp3": "Quá đáng tiếc! Chỉ thiếu một chút chính xác nữa thôi là đã có bàn thắng rồi.",
+    "after_miss_2.mp3": "Cơ hội rất rõ ràng, nhưng cú chạm cuối cùng lại đi chệch khung thành trong gang tấc.",
+    "after_miss_3.mp3": "Khoảng trống đã mở ra rất thoáng, tiếc là lực sút hơi thiếu kiểm soát.",
+    "late_trailing.mp3": "Thời gian không còn nhiều nữa, họ buộc phải dâng cao đội hình tìm kiếm bàn gỡ.",
+    "midfield_1.mp3": "Nhịp độ trận đấu đang được đẩy lên rất cao, cả hai đội đều cho thấy bản sắc riêng ở khu trung tuyến.",
+    "midfield_2.mp3": "Cuộc chiến ở khu vực giữa sân đang diễn ra cực kỳ quyết liệt và giàu tốc độ.",
+    "gk_hero.mp3": "Thủ môn ngày hôm nay đang hóa thần thực sự, liên tiếp những pha cứu thua giữ lại hy vọng cho cả đội bóng."
+  },
+  "teams": [
+    { "id": "real_madrid", "name": "Real Madrid" },
+    { "id": "manchester_united", "name": "Manchester United" },
+    { "id": "fc_barcelona", "name": "FC Barcelona" },
+    { "id": "manchester_city", "name": "Manchester City" },
+    { "id": "arsenal", "name": "Arsenal" },
+    { "id": "liverpool", "name": "Liverpool" },
+    { "id": "bayern_munich", "name": "Bayern Munich" },
+    { "id": "inter_milan", "name": "Inter Milan" },
+    { "id": "ac_milan", "name": "AC Milan" },
+    { "id": "paris_saint_germain", "name": "Paris Saint-Germain" },
+    { "id": "chelsea", "name": "Chelsea" },
+    { "id": "tottenham_hotspur", "name": "Tottenham Hotspur" },
+    { "id": "juventus", "name": "Juventus" },
+    { "id": "atletico_madrid", "name": "Atletico Madrid" },
+    { "id": "borussia_dortmund", "name": "Borussia Dortmund" },
+    { "id": "bayer_leverkusen", "name": "Bayer Leverkusen" },
+    { "id": "al_nassr", "name": "Al Nassr" },
+    { "id": "inter_miami", "name": "Inter Miami" },
+    { "id": "viet_nam", "name": "Đội tuyển Việt Nam" },
+    { "id": "phap", "name": "Đội tuyển Pháp" }
+  ],
+  "players": [
+    { "id": "messi", "name": "Lionel Messi" },
+    { "id": "ronaldo", "name": "Cristiano Ronaldo" },
+    { "id": "kylian_mbappe", "name": "Kylian Mbappé" },
+    { "id": "vinicius_junior", "name": "Vinícius Júnior" },
+    { "id": "jude_bellingham", "name": "Jude Bellingham" },
+    { "id": "rodri", "name": "Rodri" },
+    { "id": "erling_haaland", "name": "Erling Haaland" },
+    { "id": "mohamed_salah", "name": "Mohamed Salah" },
+    { "id": "lamine_yamal", "name": "Lamine Yamal" },
+    { "id": "raphinha", "name": "Raphinha" },
+    { "id": "pedri", "name": "Pedri" },
+    { "id": "bukayo_saka", "name": "Bukayo Saka" },
+    { "id": "martin_odegaard", "name": "Martin Ødegaard" },
+    { "id": "william_saliba", "name": "William Saliba" },
+    { "id": "virgil_van_dijk", "name": "Virgil van Dijk" },
+    { "id": "harry_kane", "name": "Harry Kane" },
+    { "id": "jamal_musiala", "name": "Jamal Musiala" },
+    { "id": "lautaro_martinez", "name": "Lautaro Martínez" },
+    { "id": "bruno_fernandes", "name": "Bruno Fernandes" },
+    { "id": "cole_palmer", "name": "Cole Palmer" }
+  ]
+}

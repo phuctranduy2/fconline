@@ -1,0 +1,25 @@
+{
+  "name": "fc-ron-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:init:local": "wrangler d1 execute fc-ron-d1 --local --file=./schema.sql",
+    "db:init:remote": "wrangler d1 execute fc-ron-d1 --remote --file=./schema.sql",
+    "import:csv": "tsx scripts/import-eafc26.ts data/eafc26_sample.csv --local",
+    "audio:generate": ".venv-tts/bin/python scripts/generate_vieneu_audio.py --put-local",
+    "audio:upload:remote": "bash scripts/upload-r2-remote.sh"
+  },
+  "dependencies": {
+    "hono": "^4.7.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250401.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.171.1"
+  }
+}

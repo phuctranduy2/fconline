@@ -1,0 +1,17 @@
+node_modules
+dist
+.wrangler
+.venv*
+backend/r2-audio-build
+backend/voice_refs
+scripts/audio_gen/output_audio
+raw_pes_audio
+converted_mp3
+*.rar
+.dev.vars
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+coverage

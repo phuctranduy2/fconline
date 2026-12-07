@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  --fco-bg: #070B14;
+  --fco-stadium: #0F1B33;
+  --fco-neon: #C8FF00;
+  --fco-cyan: #00E5FF;
+  --fco-gold: #F5C518;
+  --fco-glass-bg: rgba(11, 18, 34, 0.72);
+  --fco-glass-border: rgba(255, 255, 255, 0.12);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--fco-bg);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek dark scrollbar (6px) across all panels */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 229, 255, 0.45);
+}
+
+.fco-shield-clip {
+  clip-path: polygon(0% 5%, 14% 0%, 86% 0%, 100% 5%, 100% 80%, 50% 100%, 0% 80%);
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Inter', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.fco-stadium-bg {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0, 229, 255, 0.22), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 15% 10%, rgba(200, 255, 0, 0.12), transparent 55%),
+    radial-gradient(ellipse 65% 50% at 85% 15%, rgba(56, 189, 248, 0.14), transparent 55%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.018) 1px,
+      transparent 1px,
+      transparent 48px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px,
+      transparent 48px
+    ),
+    linear-gradient(180deg, #0F1B33 0%, #070B14 58%, #04070E 100%);
+}
+
+.fco-glass {
+  background: var(--fco-glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--fco-glass-border);
+}
+
+.fco-skew {
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+
+.fco-skew-lg {
+  clip-path: polygon(16px 0, 100% 0, calc(100% - 16px) 100%, 0 100%);
+}
+
+.fco-btn-neon {
+  clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+  background: linear-gradient(135deg, #C8FF00 0%, #9FE600 100%);
+  color: #070B14;
+  box-shadow: 0 0 24px rgba(200, 255, 0, 0.35);
+  transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+}
+
+.fco-btn-neon:hover {
+  transform: translateY(-1px) scale(1.02);
+  box-shadow: 0 0 34px rgba(200, 255, 0, 0.58);
+  filter: brightness(1.06);
+}
+
+.fco-tab {
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  background: rgba(15, 27, 51, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: all 160ms ease;
+}
+
+.fco-tab:hover {
+  border-color: rgba(0, 229, 255, 0.6);
+  background: rgba(0, 229, 255, 0.12);
+  color: #ffffff;
+}
+
+.fco-tab-active {
+  background: linear-gradient(135deg, rgba(0, 229, 255, 0.28), rgba(200, 255, 0, 0.22));
+  border-color: rgba(200, 255, 0, 0.85);
+  color: #C8FF00;
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.25);
+}
+
+/* Holographic card sheen */
+@keyframes fcoHoloSweep {
+  0% { transform: translateX(-140%) skewX(-24deg); }
+  100% { transform: translateX(220%) skewX(-24deg); }
+}
+
+.fco-holo-sweep::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.28) 45%,
+    rgba(0, 229, 255, 0.22) 52%,
+    rgba(245, 197, 24, 0.22) 58%,
+    transparent 78%
+  );
+  animation: fcoHoloSweep 3.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Stadium spotlight sweep */
+@keyframes fcoSpotlight {
+  0%, 100% { transform: translateX(-10%) rotate(-8deg); opacity: 0.45; }
+  50% { transform: translateX(10%) rotate(8deg); opacity: 0.75; }
+}
+
+.fco-spotlight {
+  animation: fcoSpotlight 9s ease-in-out infinite;
+}
+
+/* Live broadcast marquee ticker */
+@keyframes fcoMarquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.fco-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: fcoMarquee 32s linear infinite;
+}
+
+.fco-marquee-track:hover {
+  animation-play-state: paused;
+}
